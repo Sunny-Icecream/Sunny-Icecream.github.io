@@ -1,0 +1,68 @@
+.first {
+    background-color: rgb(224, 157, 2);
+    display: grid;
+    /*Add 4 grid-template-rows and 4 grid-template-columns*/
+    grid-template-columns: 135px 100px 100px 100px;
+    grid-template-rows: 75px 125px 125px 75px;
+    gap: 10px;
+    padding: 10px;
+}
+
+.child {
+    margin: 0;
+}
+
+.one   { 
+    grid-column: 1 / span 6;  
+    grid-row: 1 / 2; 
+    background-color: tomato; 
+}
+
+.two   { 
+    grid-column: 7 / span 6;
+    grid-row: 1 / 2;
+    /*Add grid-column-start/end and grid-row-start/end*/    
+    background-color: gold; 
+}
+
+.three {  
+    grid-column: 1 / span 3;
+    grid-row: 2 / span 2;
+    background-color: mediumseagreen; 
+}
+
+.four  { 
+    grid-column: 4 / span 6;
+    grid-row: 2 / span 1;
+    background-color: hotpink; 
+}
+
+.five  { 
+    grid-column: 10 / span 3;
+    grid-row: 2 / span 2;
+    background-color: royalblue; 
+}
+
+.six   { 
+    grid-column: 4 / span 3;
+    grid-row: 3 / span 1;
+    background-color: orchid; 
+}
+
+.seven { 
+    grid-column: 7 / span 3;
+    grid-row: 3 / span 1;
+    background-color: turquoise; 
+}
+
+.eight { 
+    grid-column: 1 / span 9;
+    grid-row: 4 / span 1;
+    background-color: coral; 
+}
+
+.nine  {  
+    grid-column: 10 / span 3;
+    grid-row: 4 / span 1;
+    background-color: slateblue; 
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Fried Chicken is Delicious!</title>
+    </head>
+    <body>
+        <h1>There are many delicious fried chickens.</h1>
+        <h1>Let's see some of the famous fried chickens.</h1>
+        <header>
+            <h1>Kentucky Fried Chicken(<a href="KFC">KFC</a>)</h1>
+        </header>
+        <h2>"It's Finger Lickin' Good" crunchy, juicy fried chicken tastes like home.</h2>
+        <details>
+            <summary>Logo</summary>
+            <img src="KFC.jpg">
+        </details>
+        <header><h1><a href="Popeyes">Popeyes</a></h1></header>
+        <h2>Mouth-watering crunch and juicy fried chicken bursting with Louisiana flavor.</h2>
+        <details>
+            <summary>Logo</summary>
+            <img src="PE.jpg">
+        </details>
+        <footer>
+            <p>©Copyright 2026 by Meng Jin Li. All rights reversed.</p>
+        </footer>
+    </body>

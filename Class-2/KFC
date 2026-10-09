@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kentucky Fried Chicken</title>
+    </head>
+    <body>
+        <header><h1>Kentucky Fried Chicken(KFC)</h1></header>
+        <p>Tastes on Fried Chicken:</p>
+        <!--ul tags the list items with bullet points-->
+        <ul>
+            <li>The chicken was seasoned with 11 herbs and spices.</li>
+            <li>Each spices layered up on the chicken, keep the meat juicy and depthen the aroma.</li>
+            <li>Deep fried under high pressure, making the exterior ultra-crispy and meat juicy.</li>
+            <li>Hand-breaded for maximum freshness.</li>
+        </ul>
+        <details>
+            <summary>Chicken</summary>
+            <img src="K ch.webp">
+        </details>
+        <footer>
+            <p>©Copyright 2026 by Meng Jin Li. All rights reversed.</p>
+        </footer>
+    </body>

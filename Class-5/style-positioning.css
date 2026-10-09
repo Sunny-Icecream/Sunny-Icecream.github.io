@@ -1,0 +1,38 @@
+.block {
+    width: 100px;
+    height: 60;
+    background-color: blueviolet;
+    position: absolute;
+}
+.block1 {
+    left: 250px;
+    top: 20px;
+}
+.block2 {
+    left: 400px;
+    top: 100px;
+}
+.block3 {
+    left: 450px;
+    top: 220px;
+}
+.block4 {
+    left: 400px;
+    top: 340px;
+}
+.block5 {
+    left: 250px;
+    top: 420px;
+}
+.block6 {
+    left: 100px;
+    top: 340px;
+}
+.block7 {
+    left: 50px;
+    top: 220px;
+}
+.block8 {
+    left: 100px;
+    top: 100px;
+}

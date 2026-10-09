@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style-positioning.css">
+    <title>Basic Layout</title>
+</head>
+<body>
+    <div class="block1">These</div>
+    <div class="block2">A</div>
+    <div class="block3">Made</div>
+    <div class="block4">Of</div>
+    <div class="block5">Blocks</div>
+    <div class="block6">Out</div>
+    <div class="block7">Oval</div>
+    <div class="block8">Are</div>
+</body>
+</html>

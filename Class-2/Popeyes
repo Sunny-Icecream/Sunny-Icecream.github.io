@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Popeyes</title>
+    </head>
+    <body>
+        <header>Popeyes</header>
+        <table>
+            <tr>
+                <td></td>
+                <th colspan="2">Tastes on Fried Chicken</th>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <th>Classic</th>
+                <th>Spiced</th>
+            </tr>
+            <tr>
+                <th rowspan="4">Rows</th>
+                <th>Row 1</th>
+                <td>12-hour marinaded.</td>
+                <td>Seasoned robust spice blend.</td>
+            </tr>
+            <tr>
+                <th>Row 2</th>
+                <td>Savory, slightly smoky, spicy.</td>
+                <td>Heavily smoked and spicy(Intense heat).</td>
+            </tr>
+            <tr>
+                <th>Row 3</th>
+                <td>Deep fried crunchy exterior.</td>
+                <td>Pan fried crispy exterior.</td>
+            </tr>
+            <tr>
+                <th>Row 4</th>
+                <td>More tender interior.</td>
+                <td>More juicy interior.</td>
+            </tr>
+        </table>
+        <details>
+            <summary>Chicken</summary>
+            <img src="P ch.webp">
+        </details>
+        <footer>
+            <p>©Copyright 2026 by Meng Jin Li. All rights reversed.</p>
+        </footer>
+    </body>
+        
