@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Apple</title>
+    </head>
+    <body>
+        <header>
+        <h1>Apple</h1>
+        <nav>
+        <a href="AppleType.html">Apple Type</a>
+        <a href="TomBrown.html">Tom Brown</a>
+        <a href="Cooking.html">Cooking</a>
+        </nav>
+        </header>
+        <h1>What type of apple suit your taste?</h1>
+        <h3>There are over 7,500 known apple cultivar breed worldwide.
+            2,500 in North America.
+        </h3>
+        <h5>*Notice* only 30 varieties near America will be included in this website.</h5>
+    </body>
+</html>
